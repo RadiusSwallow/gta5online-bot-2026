@@ -1,0 +1,5 @@
+# bs27-93b10d
+*.class
+Thumbs.db
+*.user
+.DS_Store
